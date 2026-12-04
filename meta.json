@@ -4,7 +4,7 @@
   "description": "The software development lifecycle end to end: requirements, design, building, testing, shipping, and keeping a system alive afterward.",
   "image": "cover.png",
   "file": "sdlc.zip",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "tags": [
     "sdlc",
     "software-engineering",
@@ -51,6 +51,11 @@
       "version": "1.2.0",
       "date": "2026-11-16",
       "notes": "Haiku review fixes: corrected the V-Model order and the DevOps description, clearer wording, added practice cards, and varied where the correct answer sits."
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-03",
+      "notes": "Fixed a card explanation that was cut off in the app."
     }
   ],
   "toc": [
