@@ -6,18 +6,16 @@
 Every piece of software has a life. Someone has an idea, the team works out what it should do, builds it, tests it, releases it, keeps it running, and one day switches it off. Teams that manage this journey on purpose tend to ship better software, with fewer surprises, than teams that make it up as they go. In this article we will name the journey and see what goes wrong without a plan.
 
 ## SDLC {#sdlc}
-SDLC stands for software development lifecycle. It is the sequence of phases that a piece of software passes through, from the first idea to its retirement. The usual phases are:
+SDLC stands for software development lifecycle. It is the sequence of phases that a piece of software passes through, from the first idea to its retirement. This course uses six core phases:
 
-1. **Planning:** decide whether and why to build it.
-2. **Requirements:** find out what it must do.
-3. **Design:** decide how it will be built.
-4. **Building:** write the code.
-5. **Testing:** check that it works.
-6. **Release:** put it in front of users.
-7. **Maintenance:** fix, improve and monitor it.
-8. **Retirement:** shut it down in an orderly way.
+1. **Requirements:** find out what it must do.
+2. **Design:** decide how it will be built.
+3. **Build:** write the code.
+4. **Test:** check that it works.
+5. **Deploy:** put it in front of users.
+6. **Maintain:** fix, improve and monitor it.
 
-Different teams arrange and repeat these phases differently. Some go through them once in order, and others loop through them every few weeks. But the activities themselves appear in almost every project, even when nobody names them.
+You will also see planning listed before these, to decide whether and why to build, and retirement listed after them, to shut the software down in an orderly way. Different teams arrange and repeat these phases differently. Some go through them once in order, and others loop through them every few weeks. But the activities themselves appear in almost every project, even when nobody names them.
 
 An SDLC is not paperwork for its own sake. Think of it as a shared map that tells everyone what is happening now, what comes next and who decides.
 

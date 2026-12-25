@@ -1,6 +1,6 @@
 # Test levels and test-driven development
 
-**Covers:** unit test, integration test, system test, TDD
+**Covers:** unit test, integration test, system test, acceptance test, acceptance tests, TDD
 
 ## Testing at different distances {#overview}
 Testing a whole product by hand is slow, and when it fails it does not tell you where the fault is. So teams test at several distances: close up on one function, in the middle on parts working together, and from far away on the whole product. Each level catches different problems at a different cost. Test-driven development adds a twist: you write the test first.
@@ -19,6 +19,11 @@ These tests are slower and more complex, so there are fewer of them. They catch 
 A system test checks the whole finished product from end to end, the way a real user would use it: sign up, add items to a basket, pay and receive the confirmation. It runs against a complete environment that looks like production.
 
 System tests give the most realistic result and the least precise diagnosis, because a failure could come from anywhere. They are also the slowest, so teams run them less often.
+
+## acceptance test {#acceptance-test}
+The last question is not whether the software works as built, but whether it is what people needed. An acceptance test answers that. The customer, or someone speaking for the users, checks the system against the agreed acceptance criteria and decides whether to accept it.
+
+For a shop, one such check might be: a returning shopper can find a saved item and buy it. A product can pass every technical test and still fail here, because the team built the wrong thing well.
 
 ## TDD {#tdd}
 TDD stands for test-driven development. You work in short cycles of three steps, often called red, green, refactor:
@@ -64,4 +69,5 @@ A second slip is writing the tests after the code and never seeing them fail, so
 - A unit test checks one small piece in isolation and is fast and precise.
 - An integration test checks that several parts work together.
 - A system test checks the whole product the way a user would, and is the slowest.
+- An acceptance test checks that the product meets the real needs of its users.
 - TDD means write a failing test, make it pass, then clean up.

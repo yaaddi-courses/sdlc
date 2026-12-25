@@ -6,6 +6,7 @@ Requirements and Planning,Gathering Requirements,What does requirements gatherin
 Requirements and Planning,Functional vs Non-Functional Requirements,What do functional requirements describe?,1,functional requirements|non-functional requirements,functional requirements|non-functional requirements,teach,22
 Requirements and Planning,User Stories and Acceptance Criteria,What does a user story describe?,1,user story|acceptance criteria,user story|acceptance criteria,teach,27
 Requirements and Planning,Feasibility Analysis,What does feasibility analysis check?,1,feasibility analysis,feasibility analysis,teach,32
+Requirements and Planning,Feasibility Analysis,Which measure compares gain with cost?,1,ROI,ROI,teach,254
 Design,High-Level Design vs Low-Level Design,What does high-level design sketch?,1,high-level design|low-level design,high-level design|low-level design,teach,37
 Design,Writing a Design Document,When is a design document written?,1,design document,design document,teach,42
 Design,Prototyping,What is a prototype meant to be?,1,prototype,prototype,teach,47
@@ -14,6 +15,7 @@ Implementation,Version Control in the SDLC,What does version control track?,2,ve
 Implementation,Code Reviews,When does a code review happen?,2,code review,code review,teach,62
 Implementation,Pair Programming,How many developers work together in a pair?,2,pair programming,pair programming,teach,67
 Testing,Where Testing Fits in the SDLC,"Testing belongs ___ the SDLC, not just the end.",2,"Testing belongs ___ the SDLC, not just the end.",,teach,72
+Testing,Where Testing Fits in the SDLC,Which testing hunts for weaknesses attackers use?,2,security testing,security testing,teach,269
 Testing,"Test Levels: Unit, Integration, System, Acceptance",What does a system test check?,2,unit test|integration test|system test,unit test|integration test|system test,teach,77
 Testing,Test-Driven Development Basics,What comes first in TDD?,2,TDD,TDD,teach,82
 Deployment,Deployment Strategies: Blue-Green and Canary,What does a canary release send first?,2,What does a canary release send first?,,teach,87
@@ -22,8 +24,11 @@ Deployment,Continuous Integration Basics,How often does CI merge changes?,3,cont
 Deployment,Continuous Delivery vs Continuous Deployment,What does continuous deployment do automatically?,3,continuous deployment|continuous delivery,continuous deployment|continuous delivery,teach,97
 Deployment,Release Management,What does release management coordinate?,3,release management,release management,teach,102
 Maintenance,Types of Maintenance,Pick reasons for post-ship maintenance.,3,preventive maintenance,preventive maintenance,teach,107
+Maintenance,Types of Maintenance,What is a weakness attackers can exploit?,3,vulnerability,vulnerability,teach,274
+Maintenance,Types of Maintenance,What manages the hardware and runs programs?,3,OS,OS,teach,259
 Maintenance,Monitoring Systems in Production,What does monitoring help find early?,3,monitoring,monitoring,teach,112
 Maintenance,Handling a Production Incident,What is the first priority during an incident?,3,incident|root-cause analysis,incident|root-cause analysis,teach,117
+Maintenance,Handling a Production Incident,Which work finds why an incident happened?,3,RCA,RCA,teach,264
 Maintenance,Deprecating and Sunsetting Features,How should a feature be retired?,3,deprecation,deprecation,teach,122
 SDLC Models,The Waterfall Model,How does Waterfall move through phases?,3,Waterfall,Waterfall,teach,127
 SDLC Models,The V-Model,What does the V-Model pair with each dev phase?,3,V-Model,V-Model,teach,132

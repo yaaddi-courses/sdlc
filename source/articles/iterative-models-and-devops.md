@@ -23,7 +23,7 @@ Popular frameworks are Scrum, with fixed-length sprints (short work periods, usu
 ## DevOps {#devops}
 The last idea is about what happens after the software is built. Before DevOps, one group wrote the code and threw it over a wall to another group that ran it, and each blamed the other when problems occurred. DevOps joins development and operations in one shared responsibility, so the people who build the software also share the work of keeping it running.
 
-It relies on automation: continuous integration, automated releases, monitoring and reproducible environments (setups that can be recreated exactly, anywhere). The saying "you build it, you run it" captures the spirit. Teams measure themselves with four numbers: how often they deploy, how long a change takes to reach users, how often a change causes a failure and how fast they recover.
+It relies on automation: continuous integration, automated releases, monitoring and reproducible environments (setups that can be recreated exactly, anywhere). The saying "you build it, you run it" captures the spirit. The DORA research programme suggests five numbers for measuring delivery: how often a team deploys, how long a change takes to reach users, how fast a failed deployment is recovered, how often a change causes a failure and how many deployments are unplanned fixes for problems in production.
 
 ## A worked example {#example}
 A start-up builds a recipe app. Let's compare how each model would handle the same 12 weeks.

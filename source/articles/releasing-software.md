@@ -1,6 +1,6 @@
 # Releasing software safely
 
-**Covers:** deployment, blue-green deployment, continuous integration, continuous delivery, continuous deployment, release management
+**Covers:** deployment, blue-green deployment, canary release, canary releases, continuous integration, continuous delivery, continuous deployment, release management
 
 ## Getting changes to users without drama {#overview}
 Writing the code is only half of the job. It must also reach users, and every release is a risk, because a mistake can affect everyone at once. So teams build habits and tools that make releases small, frequent and boring. In this article we start with the act of releasing, and then look at the practices that make it safe.
@@ -14,6 +14,11 @@ A deployment can fail in ways the tests did not predict, because the live enviro
 Here is one such strategy. Blue-green deployment keeps two full copies of the live environment, called blue and green. Users are on one of them, say blue. You install the new version on the idle one, green, and test it there with no users watching. When you are satisfied, you switch all the traffic from blue to green at once.
 
 The big advantage is a fast way back: if something goes wrong, switch the traffic back to blue within seconds. The cost is running two environments, which is more expensive. Changes to the database need care, because both versions must work with the same data during the switch.
+
+## canary release {#canary-release}
+A second strategy is more careful. In a canary release, the new version first serves only a small slice of the live traffic, perhaps a few users in every hundred. The team watches errors and response times for that group and compares them with everyone else.
+
+If the numbers stay healthy, the share grows until everyone is on the new version. If they get worse, the team sends the slice back to the old version. The difference from blue-green is the pace: blue-green moves everyone at once, while a canary moves a few first.
 
 ## continuous integration {#continuous-integration}
 Now think about how changes get ready for release in the first place. Continuous integration, often written CI, is the practice of merging code changes into the shared codebase frequently, at least daily, and running the automated tests on every change. Instead of saving up a huge merge that breaks in many places, the team finds problems when the change is small and fresh in the author's mind.
@@ -53,5 +58,6 @@ A related slip is deploying without a rollback plan. Decide how to go back befor
 ## Key points {#key-points}
 - A deployment puts a version where users can reach it. Plan for failure.
 - Blue-green deployment keeps two environments and switches traffic, so rollback is fast.
+- A canary release tries the new version on a small slice of traffic before everyone gets it.
 - CI merges and tests small changes often. Continuous delivery keeps software ready to release, and continuous deployment releases automatically.
 - Release management coordinates what ships and when.

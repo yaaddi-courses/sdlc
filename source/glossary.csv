@@ -35,13 +35,20 @@ V-Model,"An SDLC model that extends Waterfall by pairing each development phase 
 Iterative model,"An SDLC model that builds and improves a system through small repeated cycles, rather than trying to build the whole thing at once.",,136,iterative-models-and-devops#iterative-model
 Spiral model,An SDLC model that combines repeated iterative cycles with an explicit risk-analysis step at the start of every single cycle.,,141,iterative-models-and-devops#spiral-model
 Agile,"An SDLC approach that delivers working software in short, frequent cycles, adjusting the plan continuously based on real feedback as it comes in.",,146,iterative-models-and-devops#agile
-DevOps,"A way of working that breaks down the wall between development and operations so both share responsibility for building and running software, evolved from the traditional SDLC's separate dev and ops teams, aiming for faster and more reliable delivery.",,151,iterative-models-and-devops#devops
+DevOps,"A way of working that breaks down the wall between development and operations, so both share responsibility for building and running software, aiming for faster and more reliable delivery.",,151,iterative-models-and-devops#devops
 audit trail,"A traceable, ongoing record of past decisions and changes — e.g. a log showing who approved a change and when — kept for compliance purposes; it matters especially for regulated or high-stakes systems where real accountability is required.",,162,audit-trails-and-compliance#audit-trail
-ROI,Return on investment: the gain from a project compared with what it cost.,,32,requirements-and-feasibility#roi
-OS,Operating system: the software that manages a computer's hardware and runs other programs.,,107,keeping-software-healthy#os
-RCA,"Root cause analysis: finding the underlying reason a problem happened, not just its symptoms.",,117,keeping-software-healthy#rca
+ROI,Return on investment: the gain from a project compared with what it cost.,,253,requirements-and-feasibility#roi
+OS,Operating system: the software that manages a computer's hardware and runs other programs.,,258,keeping-software-healthy#os
+RCA,"Root cause analysis: finding the underlying reason a problem happened, not just its symptoms.",,263,keeping-software-healthy#rca
 unit tests,Small automated tests that check one function or component in isolation.,,77,test-levels-and-tdd#unit-test
 integration tests,Automated tests that check that several components work correctly together.,,77,test-levels-and-tdd#integration-test
 system tests,"A test that checks a whole finished product end to end, the way a real user would use it.",,76,test-levels-and-tdd#system-test
 deployments,The act of releasing a new version of software into an environment where people use it.,,179,releasing-software#deployment
 audit trails,"A chronological record of who did what and when in a system, kept so actions can be reviewed later.",,162,audit-trails-and-compliance#audit-trail
+canary release,"A release strategy that sends the new version to a small share of users first, then widens it if all looks well.",,86,releasing-software#canary-release
+canary releases,"A release strategy that sends the new version to a small share of users first, then widens it if all looks well.",,86,releasing-software#canary-release
+acceptance test,"A test that checks whether the finished system meets the user's or customer's real needs, so they can accept it.",,77,test-levels-and-tdd#acceptance-test
+acceptance tests,"A test that checks whether the finished system meets the user's or customer's real needs, so they can accept it.",,77,test-levels-and-tdd#acceptance-test
+security testing,"Testing that tries to find weaknesses an attacker could use, such as reaching data without permission.",,268,security-in-the-lifecycle#security-testing
+vulnerability,"A weakness in a system, its procedures or its code that an attacker or other threat could exploit.",,273,security-in-the-lifecycle#vulnerability
+security patch,A change released to repair a known weakness in software.,,276,security-in-the-lifecycle#security-patch
