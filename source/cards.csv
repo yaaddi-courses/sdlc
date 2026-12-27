@@ -34,7 +34,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 33,7,true_false,exercise,32,Feasibility analysis happens before real resources are spent.,,true,,,"The whole point of this analysis is to find major roadblocks or a poor payoff early, preventing wasted time and money later."
 34,7,select_blank,exercise,32,Feasibility analysis happens ___ real spending.,during|before|after,1,,,Feasibility analysis must happen before committing any real money or resources to ensure the project is even possible and worth pursuing.
 35,7,multiple_choice,exercise,32,What does feasibility analysis avoid?,Clear goals|Real users|Wasted resources,2,,,"Feasibility analysis finds roadblocks early, so you don't waste time or money on an unworkable idea. Clear goals and real users are things you need."
-253,7,true_false,preview,254,ROI compares a project's gain with its cost.,,true,,,ROI means return on investment: the gain left after the cost, compared with that cost.
+253,7,true_false,preview,254,ROI compares a project's gain with its cost.,,true,,,"ROI means return on investment: the gain left after the cost, compared with that cost."
 254,7,multiple_choice,main,,Which measure compares gain with cost?,ROI|Budget|Revenue,0,,,"ROI weighs gain against cost. A budget is planned spending, and revenue ignores cost."
 255,7,select_blank,exercise,254,A tool costs 100 and returns 150: ___.,ROI 50%|ROI 150%|ROI 100%,0,,,"The gain above cost is 50, and 50 divided by 100 is 50 percent."
 256,7,true_false,exercise,254,A negative ROI means the project lost money.,,true,,,It returned less than it cost.
